@@ -1,21 +1,19 @@
 Javascript libraries and Apps for Chaos Game Representation (CGR) and related iterated mapping techniques such as Universal Sequence Maps (USM).
 
 This consists of a usm Object coded in cgr.js. The easiest way to try it is to point your browser to cgr.html which will automatically load it. Note this is just an empty html page with
-
-<script src="cgr.js"></script>
+    <script src="cgr.js"></script>
 in the document's head. For inspection of the code a more convenient interface can be fount at http://code.google.com/p/cgr/source/browse/usm.js.
 
 The next step is to open your browser's console (for example in Chrome goto Tools / Developer tools. To process a sequence you could load it as the single input argument of the instantiation of the usm object, for example u=new usm('acggctgctatctgcgtacggtcgac'):
 
-> u=new usm('acggctgctatctgcgtacggtcgac')
+    > u=new usm('acggctgctatctgcgtacggtcgac')
+    usm
 
-usm
-
-ABC: Array[2]
-abc: "acgt"
-alphabet: function (seqString){//extracts alphabet
-cgr: function (bin,y){ // CGR with recursive seed
-distCoord: function (a,b){ // distance between two coordinates
+    ABC: Array[2]
+    abc: "acgt"
+    alphabet: function (seqString){//extracts alphabet
+    cgr: function (bin,y){ // CGR with recursive seed
+    distCoord: function (a,b){ // distance between two coordinates
 map: function (seq,abc,pack){
 mapBackward: Array[2]
 0: Array[26]
