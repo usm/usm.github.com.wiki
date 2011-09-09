@@ -43,7 +43,7 @@ The next step is to open your browser's console (for example in Chrome goto Tool
     length: 26
     __proto__: Array[0]
     length: 2
-_  _proto__: Array[0]
+    __proto__: Array[0]
     mapForward: Array[2]
     0: Array[26]
     0: 0.909321932633548
@@ -91,23 +91,24 @@ Another possibility, which illustrates the advantages of defining the usm object
 
     > u.seq='acggctgctatctgcgtacggtcgac'
 
-   "acggctgctatctgcgtacggtcgac"
-u.map()
-undefined
+    "acggctgctatctgcgtacggtcgac"
+    u.map()
+    undefined
 
-> u
-usm
-ABC: Array[2]
-abc: "acgt"
-alphabet: function (seqString){//extracts alphabet
-cgr: function (bin,y){ // CGR with recursive seed
-distCoord: function (a,b){ // distance between two coordinates
-map: function (seq,abc,pack){
-mapBackward: Array[2]
-mapForward: Array[2]
-pack: "compact"
-seq: "acggctgctatctgcgtacggtcgac"
-str2bin: function (pack){
-transpose: function (M){
-__proto__: Object
+    > u
+    usm
+    ABC: Array[2]
+    abc: "acgt"
+    alphabet: function (seqString){//extracts alphabet
+    cgr: function (bin,y){ // CGR with recursive seed
+    distCoord: function (a,b){ // distance between two coordinates
+    map: function (seq,abc,pack){
+    mapBackward: Array[2]
+    mapForward: Array[2]
+    pack: "compact"
+    seq: "acggctgctatctgcgtacggtcgac"
+    str2bin: function (pack){
+    transpose: function (M){
+    __proto__: Object
+
 which produces the exact same result. Inspection of the code or even the object structure will reveal how indivudual options can be set. For example note '.mapmap: function (seq,abc,pack)' with room to specify not just the sequence but also the alfabet and the type of CGR packing ("compact" or "sparse") etc.
