@@ -4,9 +4,9 @@ This consists of a usm Object coded in usm.js. The easiest way to try it is to p
 
     <script src="usm.js"></script>
 
-in the document's head. For inspection of the code a more convenient interface can be fount at https://github.com/usm/usm.github.com/blob/master/usm.js. To use it in your own application add <script> to your page's head or body with
+in the document's head. For inspection of the code a more convenient interface can be fount at https://github.com/usm/usm.github.com/blob/master/usm.js. To use it in your own application add to your page's head or body 
 
-   <script src="https://raw.github.com/usm/usm.github.com/master/usm.js"></script>
+    <script src="https://raw.github.com/usm/usm.github.com/master/usm.js"></script>
 
 The next step is to open your browser's console (for example in Chrome goto Tools / Developer tools. To process a sequence you could load it as the single input argument of the instantiation of the usm object, for example u=new usm('acggctgctatctgcgtacggtcgac'):
 
