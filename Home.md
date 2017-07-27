@@ -1,6 +1,6 @@
 Javascript libraries and Apps for Universal Sequence Maps (USM) and related iterated mapping techniques such as Chaos Game Representation (CGR).
 
-This consists of a usm Object coded in usm.js. The easiest way to try it is to point your browser to [[http://usm.github.com]] which will automatically load it. Note this is just an empty html page with
+This consists of a usm Object coded in usm.js. The easiest way to try it is to point your browser to [[http://usm.github.io]] which will automatically load it. Note this is just an empty html page with
 
     <script src="usm.js"></script>
 
